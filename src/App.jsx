@@ -168,7 +168,7 @@ function App() {
 
               <div className="detail-item">
                 <span>DEGREE</span>
-                <strong>B.E. AI & Data Science</strong>
+                <strong>B.Tech. AI & Data Science</strong>
               </div>
 
               <div className="detail-item">
@@ -260,7 +260,7 @@ function App() {
             <div className="education-card">
               <div className="education-year">2024 — PRESENT</div>
               <div>
-                <h3>B.E. Artificial Intelligence & Data Science</h3>
+                <h3>B.Tech. Artificial Intelligence & Data Science</h3>
                 <p>Velammal Engineering College</p>
                 <span>Currently pursuing third year</span>
               </div>
